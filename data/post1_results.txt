@@ -1,0 +1,238 @@
+=== POST 1 ANATOMY ANALYSIS ===
+run started: 2026-11-30 20:34:29 
+
+Loading usbr_nov26.csv ...
+rows: 28,480,617  cols: 10 
+
+== Q3: DEPTH OF RECORD ==
+earliest dateTime: 1895-01-01 
+latest   dateTime: 2026-11-28 
+
+Records by decade:
+    decade records items sites
+     <num>   <int> <int> <int>
+ 1:   1890    1706     1     2
+ 2:   1900   34978     1    32
+ 3:   1910  164588     1    45
+ 4:   1920  267197     1    58
+ 5:   1930  382055     1    72
+ 6:   1940  528561     1    92
+ 7:   1950  934215     1   125
+ 8:   1960 1400260     1   170
+ 9:   1970 2093182     1   215
+10:   1980 3218352     1   268
+11:   1990 4292337     1   303
+12:   2000 5047792     1   321
+13:   2010 5708231     1   339
+14:   2020 4407163     1   351
+
+1950s: rows: 2,313,300  items: 1  sites: 129  parameters: 30 
+1950s parameterId counts:
+    parameterId      N
+          <int>  <int>
+ 1:          20 733037
+ 2:           3 374211
+ 3:           2 282948
+ 4:        1815 281371
+ 5:          18 161526
+ 6:           6 132710
+ 7:          12  72901
+ 8:          43  47879
+ 9:        1749  39561
+10:          17  33599
+11:          27  24342
+12:        1807  23740
+13:          29  18507
+14:          56  17178
+15:          35  14745
+16:          33   8393
+17:          15   8393
+18:          36   5792
+19:          37   5792
+20:        1464   5792
+21:        1465   5792
+22:           9   5792
+23:        1830   3472
+24:        1414   2648
+25:          39   1826
+26:          16    624
+27:          41    624
+28:        1834     45
+29:        1751     30
+30:        1753     30
+    parameterId      N
+          <int>  <int>
+
+Top 10 longest-spanning items:
+   itemId      start        end     rows span_years
+   <lgcl>     <Date>     <Date>    <int>      <num>
+1:     NA 1895-01-01 2026-11-28 28480617      131.9
+
+== Q1: THE NOV 26 SPIKE ==
+Nov 26 2026 updated records: 651  across 1 items
+prior-year median daily updated records: 612 
+ratio vs median: 1.1 x
+Top 10 update days ever:
+            ud records items
+        <Date>   <int> <int>
+ 1: 2025-09-03 4591317     1
+ 2: 2025-09-04 3426128     1
+ 3: 2025-09-02 1027122     1
+ 4: 2026-03-17  189362     1
+ 5: 2025-08-07  176938     1
+ 6: 2025-08-06  163854     1
+ 7: 2025-08-08  130015     1
+ 8: 2025-08-05   90322     1
+ 9: 2025-12-15   77253     1
+10: 2026-03-18   70431     1
+
+createDate range: 2019-11-08 to 2026-11-28 
+Top 10 createDate days:
+            cd records
+        <Date>   <int>
+ 1: 2026-03-10 2637675
+ 2: 2026-03-11 2493654
+ 3: 2019-11-09 2414327
+ 4: 2024-03-28 2320919
+ 5: 2026-03-14 2199227
+ 6: 2024-03-27 1986458
+ 7: 2026-03-12 1945718
+ 8: 2019-12-06 1830386
+ 9: 2026-03-13 1669154
+10: 2019-12-05 1094233
+
+Parsing usbr-data.json ...
+catalog datasets: 15 
+metadata modified-date counts (top 10):
+mod
+2021-06-30 2026-11-26 2026-11-10 2025-02-14 2023-08-02 2022-04-25 2026-11-27 
+      3688       1676       1035        334        208        158         77 
+2021-11-30 2020-12-16 2025-07-17 
+        76         64         55 
+catalog rows with itemId parsed: 7164 
+
+catalog fields available:  
+unique spatial values (first 10): {"type":"Point","coordinates":[-98.7064,46.9306]} | {"type":"Point","coordinates":[-122.42227399,40.7174549]} | {"type":"Point","coordinates":[-121.243901,38.483609]} | {"type":"Point","coordinates":[-109.1812276,44.50289729]} | {"type":"Point","coordinates":[-109.12987759,44.51269948]} | {"type":"Point","coordinates":[-122.46750913,40.62811453]} | {"type":"Point","coordinates":[-120.1045501,39.4704469]} | {"type":"Point","coordinates":[-111.27888,39.2901]} | {"type":"Point","coordinates":[-114.14022156,34.29533439]} | {"type":"Point","coordinates":[-111.41655,40.60689]} 
+
+== Q2: WHAT'S IN THE BATCH ==
+distinct items (series): 1 
+distinct sites (locationId): 351 
+distinct parameters: 68 
+distinct source codes: 5 
+
+Rows by sourceCode:
+    sourceCode        N
+        <char>    <int>
+1: CPNHydromet 12624059
+2:      uchdb2  9040894
+3:  GPHYDROMET  5589142
+4:      lchdb2   639114
+5:         har   587408
+
+Top 15 parameterIds by rows:
+    parameterId records items sites
+          <int>   <int> <int> <int>
+ 1:           3 4171257     1   204
+ 2:           2 4014796     1   209
+ 3:          20 3146990     1   128
+ 4:          18 2171917     1   108
+ 5:          12 1321251     1    71
+ 6:        1815 1156429     1    42
+ 7:          43  981312     1    57
+ 8:          33  978314     1    68
+ 9:        1753  880284     1    65
+10:          56  878355     1    56
+11:        1751  868021     1    65
+12:           4  862838     1    68
+13:          27  750760     1    50
+14:          35  744229     1    46
+15:          39  716875     1    55
+
+Top 15 parameters with descriptions:
+    parameterId records items                           description
+          <int>   <int> <int>                                <char>
+ 1:           3 4171257     1    Reservoir Forebay Elevation (feet)
+ 2:           2 4014796     1 Reservoir Storage Content (acre-feet)
+ 3:          20 3146990     1   Daily Mean Spillway Discharge (cfs)
+ 4:          18 2171917     1                                  <NA>
+ 5:          12 1321251     1   Daily Mean Spillway Discharge (cfs)
+ 6:        1815 1156429     1                                  <NA>
+ 7:          43  981312     1                                  <NA>
+ 8:          33  978314     1      Daily Mean Total Discharge (cfs)
+ 9:        1753  880284     1                                  <NA>
+10:          56  878355     1                                  <NA>
+11:        1751  868021     1                                  <NA>
+12:           4  862838     1      Daily Mean Total Discharge (cfs)
+13:          27  750760     1                                  <NA>
+14:          35  744229     1   Daily Mean Spillway Discharge (cfs)
+15:          39  716875     1                                  <NA>
+
+Top 15 sites by number of series:
+    locationId
+         <int>
+ 1:       7104
+ 2:       7104
+ 3:       3695
+ 4:       7106
+ 5:       7106
+ 6:        276
+ 7:       7219
+ 8:       7219
+ 9:       7219
+10:       7127
+11:       7127
+12:       7125
+13:       7125
+14:       7233
+15:       7189
+                                                                                            title
+                                                                                           <char>
+ 1:  Naches River near Naches, Washington (NACW) Daily Maximum Water Temperature Time Series Data
+ 2:  Naches River near Naches, Washington (NACW) Daily Minimum Water Temperature Time Series Data
+ 3:   Tracy Fish Collection Facility Every Two Hours Pacific Brook Lamprey Count Time Series Data
+ 4:  Yakima River near Parker, Washington (PARW) Daily Maximum Water Temperature Time Series Data
+ 5:  Yakima River near Parker, Washington (PARW) Daily Minimum Water Temperature Time Series Data
+ 6:             Bighorn River and BIA Canal near St. Xavier Daily Streamflow-cfs Time Series Data
+ 7:     Yakima River at Kiona, Washington (KIOW) Daily Minimum Water Temperature Time Series Data
+ 8:     Yakima River at Kiona, Washington (KIOW) Daily Average Water Temperature Time Series Data
+ 9:     Yakima River at Kiona, Washington (KIOW) Daily Maximum Water Temperature Time Series Data
+10:  Yakima River at Cle Elum, Washington (YUMW) Daily Maximum Water Temperature Time Series Data
+11:  Yakima River at Cle Elum, Washington (YUMW) Daily Minimum Water Temperature Time Series Data
+12: Yakima River near Prosser, Washington (YRPW) Daily Maximum Water Temperature Time Series Data
+13: Yakima River near Prosser, Washington (YRPW) Daily Minimum Water Temperature Time Series Data
+14:      Grand Coulee Dam Forebay (FDRW) Daily Instant Total Dissolved Gas (TDG) Time Series Data
+15:                       Lucky Peak Lake and Dam (LUC) Daily Average Streamflow Time Series Data
+    sites
+    <int>
+ 1:     2
+ 2:     2
+ 3:     2
+ 4:     2
+ 5:     2
+ 6:     2
+ 7:     2
+ 8:     2
+ 9:     2
+10:     2
+11:     2
+12:     2
+13:     2
+14:     2
+15:     2
+
+== STATUS COLUMN ==
+         status        N
+         <char>    <int>
+ 1:             15856558
+ 2: provisional 12624059
+ 3:        <NA>       NA
+ 4:        <NA>       NA
+ 5:        <NA>       NA
+ 6:        <NA>       NA
+ 7:        <NA>       NA
+ 8:        <NA>       NA
+ 9:        <NA>       NA
+10:        <NA>       NA
+
+=== DONE ===
+run finished: 2026-11-30 20:46:46 

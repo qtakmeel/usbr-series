@@ -1,0 +1,147 @@
+=== POST 2 SEASONALITY ANALYSIS ===
+run started: 2026-12-02 17:15:36 
+
+Loading usbr_nov26.csv (flow columns only) ...
+rows loaded: 28,480,617 
+flow rows: 7,997,577 
+negative-flow rows dropped: 128,019 
+
+Parsing catalog for titles and coordinates ...
+catalog items: 7164  with coordinates: 7163 
+flow series in map: 370  sites with coordinates: 225 
+
+Computing per water-year aggregates ...
+series-year rows kept (>=300 days): 20,570 
+water years span: 1896 to 2026 
+
+
+== SITES WITH 20+ YEARS OF DAILY FLOW ==
+sites total: 224  with 20+ years: 179  with 40+ years: 130 
+
+    locationId   par         src n_years wy_first wy_last   com_date aprjul
+         <int> <int>      <char>   <int>    <int>   <int>     <IDat>  <num>
+ 1:       7189  1815 CPNHydromet     127     1896    2026 2024-04-26   0.70
+ 2:       7101    20 CPNHydromet     117     1910    2026 2024-03-19   0.45
+ 3:       7111    20 CPNHydromet     117     1910    2026 2024-04-03   0.46
+ 4:       7185  1815 CPNHydromet     117     1910    2026 2024-05-15   0.73
+ 5:       7216  1815 CPNHydromet     117     1910    2026 2024-05-06   0.65
+ 6:       7087    20 CPNHydromet     116     1911    2026 2024-04-13   0.56
+ 7:       7102    20 CPNHydromet     116     1911    2026 2024-05-19   0.55
+ 8:        281    12  GPHYDROMET     115     1912    2026 2024-05-06   0.61
+ 9:       7089    20 CPNHydromet     115     1912    2026 2024-05-01   0.72
+10:       7118    20 CPNHydromet     114     1909    2026 2024-05-22   0.43
+11:       7204  1815 CPNHydromet     114     1912    2026 2024-04-30   0.74
+12:       7093    20 CPNHydromet     113     1905    2026 2024-04-28   0.61
+13:       3642  1749 CPNHydromet     109     1918    2026 2024-05-01   0.65
+14:       7205  1815 CPNHydromet     109     1918    2026 2024-04-27   0.70
+15:       3647  1815 CPNHydromet     107     1920    2026 2024-04-13   0.61
+16:       7095    20 CPNHydromet     107     1903    2026 2024-04-23   0.45
+17:       7104  1815 CPNHydromet     107     1920    2026 2024-04-16   0.62
+18:       7186  1815 CPNHydromet     107     1920    2026 2024-03-25   0.53
+19:       7187  1815 CPNHydromet     107     1920    2026 2024-03-25   0.51
+20:       7106  1815 CPNHydromet     102     1920    2026 2024-04-03   0.55
+21:       7170  1815 CPNHydromet     101     1926    2026 2024-04-14   0.62
+22:       7196  1815 CPNHydromet     101     1926    2026 2024-04-20   0.57
+23:        475    12  GPHYDROMET     100     1925    2026 2024-05-18   0.72
+24:       7090  1815 CPNHydromet     100     1927    2026 2024-05-04   0.76
+25:       7100    20 CPNHydromet     100     1927    2026 2024-03-23   0.49
+    locationId   par         src n_years wy_first wy_last   com_date aprjul
+         <int> <int>      <char>   <int>    <int>   <int>     <IDat>  <num>
+      djf              class   lat  state
+    <num>             <char> <num> <char>
+ 1:  0.11 snowmelt-dominated 43.53   <NA>
+ 2:  0.26              mixed 42.53   <NA>
+ 3:  0.21              mixed 43.83   <NA>
+ 4:  0.09 snowmelt-dominated 43.86   <NA>
+ 5:  0.11 snowmelt-dominated 43.61   <NA>
+ 6:  0.17 snowmelt-dominated 43.13   <NA>
+ 7:  0.12 snowmelt-dominated 42.67   <NA>
+ 8:  0.10 snowmelt-dominated 43.40   <NA>
+ 9:  0.10 snowmelt-dominated 43.67   <NA>
+10:  0.09              mixed 46.67   <NA>
+11:  0.09 snowmelt-dominated 43.34   <NA>
+12:  0.13 snowmelt-dominated 44.07   <NA>
+13:  0.12 snowmelt-dominated 43.60   <NA>
+14:  0.11 snowmelt-dominated 43.59   <NA>
+15:  0.18 snowmelt-dominated 46.87   <NA>
+16:  0.17              mixed 44.07   <NA>
+17:  0.18 snowmelt-dominated 46.75   <NA>
+18:  0.24 snowmelt-dominated 47.26   <NA>
+19:  0.23 snowmelt-dominated 47.32   <NA>
+20:  0.20 snowmelt-dominated 46.50   <NA>
+21:  0.16 snowmelt-dominated 47.25   <NA>
+22:  0.18 snowmelt-dominated 46.66   <NA>
+23:  0.05 snowmelt-dominated 48.83   <NA>
+24:  0.09 snowmelt-dominated 44.29   <NA>
+25:  0.21              mixed 43.78   <NA>
+      djf              class   lat  state
+    <num>             <char> <num> <char>
+
+== CLASS COUNTS (sites with 20+ years) ==
+           flow_class     N
+               <char> <int>
+1: snowmelt-dominated   120
+2:              mixed    56
+3:   winter-dominated     3
+
+== TIMING BY STATE (sites with 20+ years) ==
+Empty data.table (0 rows and 4 cols): state,sites,median_com,median_aprjul
+
+== TOP 15 HERO CANDIDATES (natural-flow params, 20+ years) ==
+    locationId parameterId  sourceCode
+         <int>       <int>      <char>
+ 1:       7189        1815 CPNHydromet
+ 2:       7101          20 CPNHydromet
+ 3:       7111          20 CPNHydromet
+ 4:       7185        1815 CPNHydromet
+ 5:       7216        1815 CPNHydromet
+ 6:       7087          20 CPNHydromet
+ 7:       7102          20 CPNHydromet
+ 8:        281          12  GPHYDROMET
+ 9:       7089          20 CPNHydromet
+10:       7118          20 CPNHydromet
+11:       7204        1815 CPNHydromet
+12:       7093          20 CPNHydromet
+13:       3642        1749 CPNHydromet
+14:       7205        1815 CPNHydromet
+15:       3647        1815 CPNHydromet
+                                                                                            title
+                                                                                           <char>
+ 1: Lucky Peak Lake and Dam (LUC) Daily Average Lake/Reservoir Inflow (computed) Time Series Data
+ 2:                 Snake River at Milner, Idaho (MILI) Daily Average Streamflow Time Series Data
+ 3:             Henry's Fork near Rexburg, Idaho (REXI) Daily Average Streamflow Time Series Data
+ 4:             Jackson Lake and Jackson Lake Dam (JCK) Daily Average Streamflow Time Series Data
+ 5:                Snake River near Heise, Idaho (HEII) Daily Average Streamflow Time Series Data
+ 6:            Snake River near Blackfoot, Idaho (BFTI) Daily Average Streamflow Time Series Data
+ 7:         Snake River near Minidoka Dam, Idaho (MINI) Daily Average Streamflow Time Series Data
+ 8:          Boysen Reservoir Dam and Powerplant Daily Lake/Reservoir Inflow-cfs Time Series Data
+ 9:         Boise River near Twin Springs, Idaho (BTSI) Daily Average Streamflow Time Series Data
+10:     Tieton River near Tieton Canal Headworks (TICW) Daily Average Streamflow Time Series Data
+11: South Fork Boise River at Anderson Ranch Dam (ANDI) Daily Average Streamflow Time Series Data
+12:              Fall River near Squirrel, Idaho (FALI) Daily Average Streamflow Time Series Data
+13:     Arrowrock Reservoir (ARK) Daily Average Lake/Reservoir Inflow (computed) Time Series Data
+14:     Middle Fork Boise River at Arrowrock Dam (ARKI) Daily Average Streamflow Time Series Data
+15:             Bumping Lake and Bumping Lake Dam (BUM) Daily Average Streamflow Time Series Data
+    n_years wy_first wy_last mean_q_cfs   com_date aprjul   lat  state
+      <int>    <int>   <int>      <num>     <IDat>  <num> <num> <char>
+ 1:     127     1896    2026  2719.0312 2024-04-26   0.70 43.53   <NA>
+ 2:     117     1910    2026  2475.6057 2024-03-19   0.45 42.53   <NA>
+ 3:     117     1910    2026  2086.0735 2024-04-03   0.46 43.83   <NA>
+ 4:     117     1910    2026  1428.3841 2024-05-15   0.73 43.86   <NA>
+ 5:     117     1910    2026  6986.4729 2024-05-06   0.65 43.61   <NA>
+ 6:     116     1911    2026  4666.5770 2024-04-13   0.56 43.13   <NA>
+ 7:     116     1911    2026  6402.8190 2024-05-19   0.55 42.67   <NA>
+ 8:     115     1912    2026  1512.9075 2024-05-06   0.61 43.40   <NA>
+ 9:     115     1912    2026  1198.9183 2024-05-01   0.72 43.67   <NA>
+10:     114     1909    2026   436.5184 2024-05-22   0.43 46.67   <NA>
+11:     114     1912    2026   963.7549 2024-04-30   0.74 43.34   <NA>
+12:     113     1905    2026   697.5412 2024-04-28   0.61 44.07   <NA>
+13:     109     1918    2026  2338.1006 2024-05-01   0.65 43.60   <NA>
+14:     109     1918    2026  2342.0188 2024-04-27   0.70 43.59   <NA>
+15:     107     1920    2026   288.6799 2024-04-13   0.61 46.87   <NA>
+
+Computing day-of-year climatology ...
+climatology rows: 65,514 
+
+=== DONE ===
+run finished: 2026-12-02 17:18:13 

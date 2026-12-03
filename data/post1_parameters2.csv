@@ -1,0 +1,69 @@
+parameterId,records,items,sites,par_phrase,description
+2,4014796,209,209,Lake/Reservoir Elevation-ft,Reservoir Forebay Elevation (feet)
+3,4171257,204,204,Lake/Reservoir Storage-af,Reservoir Storage Content (acre-feet)
+4,862838,68,68,Average Air Temperature,Agate Reservoir and Dam (AGA) average daily air temperature in degrees Fahrenheit (F).
+6,685648,40,40,Average Canal Flow,Daily Mean Canal Discharge (cfs)
+7,134090,15,15,Average Canal Stage,"Eagle Rock Canal near Highway 26, Ririe, Idaho (ELCI) average daily canal stage in feet (ft). Stage is the water level above some arbitrary point, usually with the zero height being near the canal bottom."
+9,65766,3,3,Full Natural Flow-cfs,California Great Basin Region Water Operations Data for Millerton Lake and Friant Dam.
+11,129054,6,6,Lake/Reservoir Inflow - Unregulated-cfs,"Daily average unregulated lake/reservoir inflow in cubic feet per second for Flaming Gorge Reservoir, Dam, and Powerplant. Data are typically updated once a day."
+12,1321251,71,71,Lake/Reservoir Inflow-cfs,Daily Mean Computed Inflow (cfs)
+13,114905,15,15,Lake/Reservoir Release - Bypass-cfs,"Daily average lake/reservoir bypass release in cubic feet per second for Blue Mesa Reservoir, Dam, and Powerplant. Data are typically updated once a day."
+15,57241,2,2,Lake/Reservoir Release - Outlet-cfs,California Great Basin Region Water Operations Data for Millerton Lake and Friant Dam.
+16,155062,9,9,Lake/Reservoir Release - Powerplant-cfs,"Daily average lake/reservoir powerplant release in cubic feet per second for Lake Powell, Glen Canyon Dam, and Powerplant. Data are typically updated once a day."
+17,453448,29,29,Lake/Reservoir Release - Spillway-cfs,Daily Mean Spillway Discharge (cfs)
+18,2171917,108,108,Lake/Reservoir Release - Total-cfs,Daily Mean Total Discharge (cfs)
+20,3146990,128,128,Average Streamflow,Daily Mean River Discharge (cfs)
+21,414285,35,35,Average Stream Gage Height,Data are from the Lower Colorado Hydrologic Database and updated once daily. 
+24,135570,15,15,Average Water Temperature,Data are from the Lower Colorado Hydrologic Database and updated once daily. 
+25,43791,8,8,Average Wind Direction,"Arrowrock Reservoir (ARK) average daily wind direction (the direction from which the wind is blowing) in degrees, measured clockwise from north on an azimuth circle. An azimuth circle consists of 360 degrees. Ninety degrees corresponds to east, 180 degrees corresponds to south, 270 degrees corresponds to west, and both 360 degrees and 0 degrees correspond to north."
+26,13600,3,3,Average Wind Speed,"Gunnison, Colorado Cooperative CoAgMET Weather Station - Colorado State University (CSU) (GUN01) average daily wind speed in miles per hour (mph)."
+27,750760,50,50,Lake/Reservoir Area-acres,Daily instantaneous lake/reservoir area in acres for Taylor Park Reservoir and Dam. Data are typically updated once a day.
+29,54672,2,2,Streamflow,"Snake River at Neeley, Idaho (AMFI) instant daily stream, river, or other natural/semi-natural water channel flow in cubic feet per second (cfs). Daily refers to one measurement per day."
+33,978314,68,68,Total Precipitation,Daily Total Precipitation (inches)
+35,744229,46,46,Lake/Reservoir Evaporation-af,"Daily total lake/reservoir evaporation in acre-feet for Blue Mesa Reservoir, Dam, and Powerplant. Data are typically updated once a day."
+36,30223,1,1,Lake/Reservoir Evaporation-cfs,California Great Basin Region Water Operations Data for Millerton Lake and Friant Dam.
+37,30223,1,1,Lake/Reservoir Evaporation-inches,California Great Basin Region Water Operations Data for Millerton Lake and Friant Dam.
+38,97751,6,6,Lake/Reservoir Inflow - Unregulated-af,"Daily total unregulated lake/reservoir inflow volume in acre-feet for Blue Mesa Reservoir, Dam, and Powerplant. Data are typically updated once a day."
+39,716875,55,55,Lake/Reservoir Inflow-af,Daily total lake/reservoir inflow in acre-feet for Taylor Park Reservoir and Dam. Data are typically updated once a day.
+40,62877,10,10,Lake/Reservoir Release - Bypass-af,"Daily total lake/reservoir bypass release in acre-feet for Blue Mesa Reservoir, Dam, and Powerplant. Data are typically updated once a day."
+41,125748,9,9,Lake/Reservoir Release - Powerplant-af,"Daily total lake/reservoir powerplant release in acre-feet for Lake Powell, Glen Canyon Dam, and Powerplant. Data are typically updated once a day."
+43,981312,57,57,Lake/Reservoir Release - Total-af,Data are from the Lower Colorado Hydrologic Database and updated once daily. 
+51,46569,2,2,Lake/Reservoir Bank Storage-af,"Daily total lake/reservoir bank storage in acre-feet for Flaming Gorge Reservoir, Dam, and Powerplant. Data are typically updated once a day."
+52,38606,2,2,Lake/Reservoir Side Inflow-cfs,"Daily average lake/reservoir side inflow in cubic feet per second for Morrow Point Reservoir, Dam, and Powerplant. Data are typically updated once a day."
+53,38405,2,2,Lake/Reservoir Side Inflow Volume-af,"Daily total lake/reservoir side inflow volume in acre-feet for Morrow Point Reservoir, Dam, and Powerplant. Data are typically updated once a day."
+54,20511,1,1,Lake/Reservoir Modified Unregulated Inflow-cfs,Daily average modified unregulated lake/reservoir inflow in cubic feet per second for Navajo Reservoir and Dam. Data are typically updated once a day.
+55,16887,1,1,Lake/Reservoir Modified Unregulated Inflow Volume-af,Daily total modified unregulated lake/reservoir inflow volume in acre-feet for Navajo Reservoir and Dam. Data are typically updated once a day.
+56,878355,56,56,Lake/Reservoir Delta Storage-af,"Daily total lake/reservoir change in storage in acre-feet for Blue Mesa Reservoir, Dam, and Powerplant. Data are typically updated once a day."
+57,6537,1,1,Average San Juan Chama Inflow Volume-af,Daily total average San Juan Chama inflow volume in acre-feet for Heron Reservoir and Dam. Data are typically updated once a day.
+1414,27213,1,1,Lake/Reservoir Release - Heart Mtn Powerplant-cfs,"Daily Mean Power Turbine Discharge, Heart Mtn (cfs)"
+1464,30227,1,1,Lake/Reservoir Release - Madera Canal-cfs,California Great Basin Region Water Operations Data for Millerton Lake and Friant Dam. Average daily release from Friant Dam to the Madera Canal in cubic feet per second (cfs). These flows do not contribute to river flows below the Dam. 
+1465,30227,1,1,Lake/Reservoir Release - Friant-Kern Canal-cfs,California Great Basin Region Water Operations Data for Millerton Lake and Friant Dam. Average daily release from Friant Dam to the Friant-Kern Canal in cubic feet per second (cfs). These flows do not contribute to river flows below the Dam. 
+1736,13591,3,3,Calculated Evapotranspiration (1982 K-P Alfalfa Reference),"Gunnison, Colorado Cooperative CoAgMET Weather Station - Colorado State University (CSU) (GUN01) total daily evapotranspiration in inches (in) using the 1982 Kimberly-Penman (KP) Alfalfa Reference (https://doi.org/10.1061/JRCEA4.0001372). This value is calculated using three daily summary values: wind, dew point, and solar radiation. Additional values are also included in the calculation."
+1737,13033,3,3,Calculated Evapotranspiration (ASCE Grass Reference),"Gunnison, Colorado Cooperative CoAgMET Weather Station - Colorado State University (CSU) (GUN01) total daily evapotranspiration in inches (in) using the American Society of Civil Engineers (ASCE) Grass Reference (https://doi.org/10.1061/9780784408056). This value is calculated using three daily summary values: wind, dew point, and solar radiation. Additional values are also included in the calculation."
+1738,13598,3,3,Calculated Evapotranspiration (ASCE Alfalfa Reference),"Gunnison, Colorado Cooperative CoAgMET Weather Station - Colorado State University (CSU) (GUN01) total daily evapotranspiration in inches (in) using the American Society of Civil Engineers (ASCE) Alfalfa Reference (https://doi.org/10.1061/9780784408056). This value is calculated using three daily summary values: wind, dew point, and solar radiation. Additional values are also included in the calculation."
+1741,36875,3,3,Average Barometric Pressure (Sea Level),"Columbia River at Washington, United States/Canada Boundary (CIBW) average daily barometric pressure at sea level in millimeters of mercury (mmHg)."
+1749,251258,11,11,Average Lake/Reservoir Inflow (computed),American Falls Reservoir and Dam (AMF) average daily computed reservoir inflow in cubic feet per second (cfs).
+1751,868021,65,65,Minimum Air Temperature,Agate Reservoir and Dam (AGA) minimum daily air temperature in degrees Fahrenheit (F).
+1753,880284,65,65,Maximum Air Temperature,Agate Reservoir and Dam (AGA) maximum daily air temperature in degrees Fahrenheit (F).
+1755,17678,3,3,Total Pan Evaporation,North Fork Malheur River at Beulah Reservoir and Agency Valley Dam (BEUO) total daily pan evaporation in inches (in).
+1758,8449,1,1,Average Pump Discharge,"Miller Hill Pumping Plant near Klamath Falls, Oregon (MHPO) average daily pump discharge in cubic feet per second (cfs)."
+1763,70682,5,5,Snow Water Equivalent,"Atlanta, Idaho Hydromet Weather Station (ATLI) instant daily snow water equivalent in inches (in)."
+1765,13600,3,3,Total Solar Radiation - Global,"Gunnison, Colorado Cooperative CoAgMET Weather Station - Colorado State University (CSU) (GUN01) total daily global solar radiation in Langleys (Ly)."
+1767,13600,3,3,Average Relative Humidity,"Gunnison, Colorado Cooperative CoAgMET Weather Station - Colorado State University (CSU) (GUN01) average daily relative humidity as a percentage."
+1770,13608,3,3,Maximum Wind Gust Speed,"Gunnison, Colorado Cooperative CoAgMET Weather Station - Colorado State University (CSU) (GUN01) maximum daily wind gust speed in miles per hour (mph)."
+1772,87813,11,11,Minimum Water Temperature,"Yakima River at Easton, Washington (EASW) minimum daily water temperature in degrees Fahrenheit (F)."
+1773,102186,11,11,Maximum Water Temperature,"Yakima River at Easton, Washington (EASW) maximum daily water temperature in degrees Fahrenheit (F)."
+1774,29360,3,3,Maximum Water Temperature,"Columbia River at Washington, United States/Canada Boundary (CIBW) maximum daily water temperature in degrees Celsius (C)."
+1775,29361,3,3,Minimum Water Temperature,"Columbia River at Washington, United States/Canada Boundary (CIBW) minimum daily water temperature in degrees Celsius (C)."
+1776,13600,3,3,Total Wind Run,"Gunnison, Colorado Cooperative CoAgMET Weather Station - Colorado State University (CSU) (GUN01) total daily wind run in miles."
+1777,34961,4,4,Average Water Temperature,"Columbia River at Washington, United States/Canada Boundary (CIBW) average daily water temperature in degrees Celsius (C)."
+1786,12723,3,3,Average Dew Point Temperature,"Gunnison, Colorado Cooperative CoAgMET Weather Station - Colorado State University (CSU) (GUN01) average daily dew point temperature in degrees Fahrenheit (F)."
+1807,183738,9,9,Average Gain,"American Falls Reservoir and Dam (AMF) daily average gain in cubic feet per second (cfs). Gain refers to the increase in flow between two points, typically from the groundwater system."
+1808,36822,3,3,Total Dissolved Gas (TDG),"Columbia River at Washington, United States/Canada Boundary (CIBW) instant daily total dissolved gas in millimeters of mercury (mmHg). Total dissolved gas refers to the total amount of dissolved gas in water."
+1810,569873,50,50, Cumulative Water Year Precipitation,"Agate Reservoir and Dam (AGA) cumulative water year precipitation in inches (in), updated daily. The value for each day is the sum of the precipitation for all prior days in the water year and the current day."
+1815,1156429,42,42,Calculated Calculated Unregulated Flow,Agate Reservoir and Dam (AGA) daily calculated unregulated flow in cubic feet per second (cfs). Calculated unregulated flow removes the influence of reservoirs and does not account for the influence of diversions.
+1817,13025,3,3,Calculated Growing Degree Days (50 Degree Base Temperature),"Gunnison, Colorado Cooperative CoAgMET Weather Station - Colorado State University (CSU) (GUN01) calculated daily Growing Degree Days. Growing Degree Days (GDDs) are calculated in degrees Fahrenheit using a base temperature of 50 degrees Fahrenheit. GDDs are measure of heat accumulation used by horticulturists, gardeners, and farmers to predict plant and animal development rates such as the date that a flower will bloom, an insect will emerge from dormancy, or a crop will reach maturity. GDD(50 Deg) is calculated as (Max Air Temp + Min Air Temp) / 2 - Base Temperature, where the Base Temperature (Tbase) is 50 degrees Fahrenheit. Any temperature below Tbase is set to Tbase before calculating the average."
+1818,33041,3,3,Total Dissolved Gas (TDG),"Columbia River at Washington, United States/Canada Boundary (CIBW) instant daily total dissolved gas as a percentage. It is the sum of all partial pressures of all gases in a water sample. "
+1830,125707,8,8,Lake/Reservoir Release - Total,"Agate Reservoir and Dam (AGA) instant daily total lake/reservoir release, i.e. the sum of all water released from the lake/reservoir in cubic feet per second (cfs). Daily refers to one measurement per day."
+1834,31150,3,3,Average Lake/Reservoir Elevation,Clear Lake Reservoir West Lobe (CLK) average daily lake/reservoir elevation in feet (ft). Elevation is typically reported as feet above mean sea level (msl) for the location specified datum. Daily refers to one measurement per day.
+1835,8521,3,3,Average Secondary Canal Stage,"Klamath Straits Drain Pumping Plant E/EE (EEEO) average daily canal stage in feet (ft). Stage is the water level above some arbitrary point, usually with the zero height being near the canal bottom. This parameter is for a secondary canal stage sensor at a given location."

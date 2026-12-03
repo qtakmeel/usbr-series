@@ -1,0 +1,65 @@
+=== POST 1 MISSINGNESS FIRST LOOK ===
+run started: 2026-11-30 22:45:18 
+
+Loading usbr_nov26.csv (selected columns) ...
+rows: 28,480,617 
+
+== Column-level missing/blank ==
+        column  missing   pct
+        <char>    <int> <num>
+1:  updateDate 17955090 63.04
+2:      status 15856558 55.67
+3:      result  1610052  5.65
+4:  result_num  1610052  5.65
+5:  locationId        0  0.00
+6: parameterId        0  0.00
+7:  sourceCode        0  0.00
+8:    dateTime        0  0.00
+9:  createDate        0  0.00
+
+== By source system ==
+    sourceCode     rows missing_result_num blank_result blank_status
+        <char>    <int>              <int>        <int>        <int>
+1: CPNHydromet 12624059             101214       101214            0
+2:      uchdb2  9040894            1494133      1494133      9040894
+3:  GPHYDROMET  5589142                  0            0      5589142
+4:      lchdb2   639114              14705        14705       639114
+5:         har   587408                  0            0       587408
+   provisional pct_missing_num pct_blank_status pct_provisional
+         <int>           <num>            <num>           <num>
+1:    12624059             0.8                0             100
+2:           0            16.5              100               0
+3:           0             0.0              100               0
+4:           0             2.3              100               0
+5:           0             0.0              100               0
+
+Distinct status values (top 10):
+         status        N
+         <char>    <int>
+ 1:             15856558
+ 2: provisional 12624059
+ 3:        <NA>       NA
+ 4:        <NA>       NA
+ 5:        <NA>       NA
+ 6:        <NA>       NA
+ 7:        <NA>       NA
+ 8:        <NA>       NA
+ 9:        <NA>       NA
+10:        <NA>       NA
+
+== Missing result_num by top-10 parameters ==
+    parameterId    rows missing_result_num pct_missing
+          <int>   <int>              <int>       <num>
+ 1:           3 4171257             138394         3.3
+ 2:           2 4014796             152856         3.8
+ 3:          20 3146990              12428         0.4
+ 4:          18 2171917              85526         3.9
+ 5:          12 1321251              80357         6.1
+ 6:        1815 1156429              51130         4.4
+ 7:          43  981312             210723        21.5
+ 8:          33  978314                817         0.1
+ 9:        1753  880284                  0         0.0
+10:          56  878355             214796        24.5
+
+=== DONE ===
+run finished: 2026-11-30 22:52:28 

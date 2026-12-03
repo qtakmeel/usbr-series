@@ -1,0 +1,201 @@
+=== POST 1 ITEM-LEVEL ANALYSIS ===
+run started: 2026-11-30 22:22:53 
+
+mapping loaded from post1_item_map.csv: 1676 rows
+mapping rows: 1676  distinct items: 1676 
+series keys mapping to >1 item: 2 
+   locationId parameterId  sourceCode     N
+        <int>       <int>      <char> <int>
+1:       7189          20 CPNHydromet     2
+2:        276          20  GPHYDROMET     2
+map deduplicated to: 1674 rows
+
+Parsing usbr-data.json ...
+catalog datasets with itemId: 7164 
+batch items found in catalog: 1674 of 1674 
+
+== METADATA SPIKE ==
+batch items modified on 2026-11-26: 1674 of 1674 
+catalog-wide median datasets modified per day (before Nov 26): 2 
+Nov 26 batch republication vs that median: 837 x
+Top 10 catalog modified days:
+      modified     N
+        <Date> <int>
+ 1: 2021-06-30  3688
+ 2: 2026-11-26  1676
+ 3: 2026-11-10  1035
+ 4: 2023-08-02   208
+ 5: 2026-11-27    77
+ 6: 2026-04-27    46
+ 7: 2025-04-08    40
+ 8: 2021-03-31    37
+ 9: 2026-03-11    35
+10: 2021-03-29    31
+
+parameters with a title-derived name: 68  description-derived: 68 
+
+Loading usbr_nov26.csv ...
+rows: 28,480,617 
+rows matched to an item: 28480617 
+
+== DEPTH OF RECORD (item-level) ==
+    decade records items sites
+     <num>   <int> <int> <int>
+ 1:   1890    1706     2     2
+ 2:   1900   34978    40    32
+ 3:   1910  164588    71    45
+ 4:   1920  267197    96    58
+ 5:   1930  382055   129    72
+ 6:   1940  528561   190    92
+ 7:   1950  934215   316   125
+ 8:   1960 1400260   506   170
+ 9:   1970 2093182   723   215
+10:   1980 3218352  1089   268
+11:   1990 4292337  1316   303
+12:   2000 5047792  1493   321
+13:   2010 5708231  1641   339
+14:   2020 4407163  1661   351
+
+1950s: rows: 2,313,300  items: 320  sites: 129 
+
+Pre-1900 rows: 1706  items: 2 
+Pre-1900 item titles:
+   itemId
+    <int>
+1: 132297
+2: 131603
+                                                                                         title
+                                                                                        <char>
+1:              Snake River near Irwin, Idaho (PALI) Daily Average Streamflow Time Series Data
+2: Lucky Peak Lake and Dam (LUC) Daily Calculated Calculated Unregulated Flow Time Series Data
+
+1900-1952 rows: 1,603,698  items: 260 
+
+Top 10 longest-spanning series:
+    itemId      start        end span_years  rows
+     <int>     <IDat>     <IDat>      <num> <int>
+ 1: 131603 1895-01-01 2026-11-27      131.9 48090
+ 2: 132297 1899-10-01 2026-11-27      127.2 30077
+ 3: 131234 1902-01-01 2026-11-27      124.9 45830
+ 4: 130873 1902-10-01 2026-11-27      124.2 40024
+ 5: 131253 1903-01-01 2026-11-27      123.9 45615
+ 6: 132747 1903-04-01 2026-11-27      123.7 26948
+ 7: 133428 1903-04-01 2026-11-27      123.7 39003
+ 8: 131206 1903-10-01 2026-11-27      123.2 45348
+ 9: 132910 1904-05-09 2026-11-27      122.6 43313
+10: 130251 1904-05-12 2026-11-27      122.5 34264
+                                                                                             title
+                                                                                            <char>
+ 1:    Lucky Peak Lake and Dam (LUC) Daily Calculated Calculated Unregulated Flow Time Series Data
+ 2:                 Snake River near Irwin, Idaho (PALI) Daily Average Streamflow Time Series Data
+ 3:                           Kachess Lake and Dam (KAC) Daily Average Streamflow Time Series Data
+ 4:               Henry's Fork near Ashton, Idaho (HFAI) Daily Average Streamflow Time Series Data
+ 5:                         Keechelus Lake and Dam (KEE) Daily Average Streamflow Time Series Data
+ 6:                        Ririe Reservoir and Dam (RIR) Daily Average Streamflow Time Series Data
+ 7:           Teton River near St. Anthony, Idaho (TEAI) Daily Average Streamflow Time Series Data
+ 8:              Jackson Lake and Jackson Lake Dam (JCK) Daily Average Streamflow Time Series Data
+ 9: New Reservation Canal near Parker, Washington (RSCW) Daily Average Canal Flow Time Series Data
+10:            Yakima River at Easton, Washington (EASW) Daily Average Streamflow Time Series Data
+
+Top 15 parameters (named):
+Key: <parameterId>
+    parameterId records items sites                              par_phrase
+          <int>   <int> <int> <int>                                  <char>
+ 1:           2 4014796   209   209             Lake/Reservoir Elevation-ft
+ 2:           3 4171257   204   204               Lake/Reservoir Storage-af
+ 3:           4  862838    68    68                 Average Air Temperature
+ 4:           6  685648    40    40                      Average Canal Flow
+ 5:           7  134090    15    15                     Average Canal Stage
+ 6:           9   65766     3     3                   Full Natural Flow-cfs
+ 7:          11  129054     6     6 Lake/Reservoir Inflow - Unregulated-cfs
+ 8:          12 1321251    71    71               Lake/Reservoir Inflow-cfs
+ 9:          13  114905    15    15     Lake/Reservoir Release - Bypass-cfs
+10:          15   57241     2     2     Lake/Reservoir Release - Outlet-cfs
+11:          16  155062     9     9 Lake/Reservoir Release - Powerplant-cfs
+12:          17  453448    29    29   Lake/Reservoir Release - Spillway-cfs
+13:          18 2171917   108   108      Lake/Reservoir Release - Total-cfs
+14:          20 3146990   128   128                      Average Streamflow
+15:          21  414285    35    35              Average Stream Gage Height
+                                                                                                                                                                                                     description
+                                                                                                                                                                                                          <char>
+ 1:                                                                                                                                                                           Reservoir Forebay Elevation (feet)
+ 2:                                                                                                                                                                        Reservoir Storage Content (acre-feet)
+ 3:                                                                                                                       Agate Reservoir and Dam (AGA) average daily air temperature in degrees Fahrenheit (F).
+ 4:                                                                                                                                                                             Daily Mean Canal Discharge (cfs)
+ 5: Eagle Rock Canal near Highway 26, Ririe, Idaho (ELCI) average daily canal stage in feet (ft). Stage is the water level above some arbitrary point, usually with the zero height being near the canal bottom.
+ 6:                                                                                                                       California Great Basin Region Water Operations Data for Millerton Lake and Friant Dam.
+ 7:                                            Daily average unregulated lake/reservoir inflow in cubic feet per second for Flaming Gorge Reservoir, Dam, and Powerplant. Data are typically updated once a day.
+ 8:                                                                                                                                                                             Daily Mean Computed Inflow (cfs)
+ 9:                                                    Daily average lake/reservoir bypass release in cubic feet per second for Blue Mesa Reservoir, Dam, and Powerplant. Data are typically updated once a day.
+10:                                                                                                                       California Great Basin Region Water Operations Data for Millerton Lake and Friant Dam.
+11:                                            Daily average lake/reservoir powerplant release in cubic feet per second for Lake Powell, Glen Canyon Dam, and Powerplant. Data are typically updated once a day.
+12:                                                                                                                                                                          Daily Mean Spillway Discharge (cfs)
+13:                                                                                                                                                                             Daily Mean Total Discharge (cfs)
+14:                                                                                                                                                                             Daily Mean River Discharge (cfs)
+15:                                                                                                                                Data are from the Lower Colorado Hydrologic Database and updated once daily. 
+
+Items with a state named in title: 395 of 1674 
+
+Items per state (title-based):
+           state items
+          <char> <int>
+ 1:        idaho   119
+ 2:   washington    97
+ 3:     colorado    67
+ 4:       oregon    52
+ 5:      wyoming    38
+ 6:       nevada    12
+ 7:   california     5
+ 8:      montana     5
+ 9: north_dakota     2
+10:         utah     0
+11:      arizona     0
+12:   new_mexico     0
+13:        texas     0
+14:     oklahoma     0
+15:       kansas     0
+16:     nebraska     0
+17: south_dakota     0
+
+items with coordinates: 1674 
+
+Items per state (coordinate bounding boxes, ambiguous dropped):
+           state items
+          <char> <int>
+ 1:     Colorado   253
+ 2:         Utah   218
+ 3:        Idaho   205
+ 4:       Oregon   197
+ 5:   Washington   159
+ 6:      Wyoming   118
+ 7:   New Mexico    48
+ 8:     Nebraska    35
+ 9:       Kansas    26
+10: South Dakota    21
+11:   California    20
+12:      Montana    19
+13: North Dakota    16
+14:        Texas     7
+
+Top 15 sites by records:
+Key: <locationId>
+    locationId records items                                  site_title
+         <int>   <int> <int>                                      <char>
+ 1:          1   30519     3                                  Marys Lake
+ 2:          2    6533     2                   Audubon Lake North Dakota
+ 3:          3   47866     2                 Gray Reef Reservoir and Dam
+ 4:        257  110082     4                 Angostura Reservoir and Dam
+ 5:        259   89083     3         Alcova Reservoir Dam and Powerplant
+ 6:        262   71404     3                    Anchor Reservoir and Dam
+ 7:        266   36583     3                         Lake Alice and Dams
+ 8:        267   84641     8                    Avalon Reservoir and Dam
+ 9:        268   23670     2                 Box Butte Reservoir and Dam
+10:        269  191971     7  Buffalo Bill Reservoir Dam and Powerplants
+11:        271   22800     2   South Fork Dike at Buffalo Bill Reservoir
+12:        274   43502     3             Belle Fourche Reservoir and Dam
+13:        275  135048     6  Bighorn Lake Yellowtail Dam and Powerplant
+14:        276   73569     4 Bighorn River and BIA Canal near St. Xavier
+15:        277  180249     9                 Big Sandy Reservoir and Dam
+
+=== DONE ===
+run finished: 2026-11-30 22:28:51 

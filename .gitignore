@@ -1,0 +1,5 @@
+# raw batch and catalogs are never committed
+*.csv
+!data/*.csv
+usbr_nov26.csv
+raw/
